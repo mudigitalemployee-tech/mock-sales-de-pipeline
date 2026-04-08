@@ -1,0 +1,21 @@
+transaction_id,customer_name,product_name,quantity,unit_price,transaction_date,email,phone,region
+1,John Smith,Laptop,2.0,899.99,2026-01-15,john.smith@email.com,1234567890,North
+2,Sarah Johnson,Mouse,5.0,25.5,2026-01-16,sarah.j@email.com,1234567891,South
+3,Mike Wilson,Keyboard,3.0,75.0,2026-01-17,mike.w@email.com,1234567892,East
+4,Emma Brown,Monitor,1.0,299.99,2026-01-18,emma.b@email.com,1234567893,West
+5,David Lee,Headphones,4.0,150.0,2026-01-19,david.lee@email.com,1234567894,North
+6,Lisa Chen,Webcam,2.0,89.99,2026-01-20,lisa.c@email.com,1234567895,South
+7,Tom Anderson,USB Cable,10.0,12.99,2026-01-21,tom.a@email.com,1234567896,East
+8,Rachel Green,Laptop Stand,1.0,45.5,2026-01-22,rachel.g@email.com,1234567897,West
+9,James Taylor,External SSD,2.0,199.99,2026-01-23,james.t@email.com,1234567898,North
+10,Amy White,Mouse Pad,8.0,15.99,2026-01-24,amy.w@email.com,1234567899,South
+11,Chris Martin,HDMI Cable,5.0,18.5,2026-01-25,chris.m@email.com,1234567800,East
+12,Nina Patel,Wireless Charger,3.0,35.0,2026-01-26,nina.p@email.com,1234567801,West
+13,Robert King,Desk Lamp,2.0,42.99,2026-01-27,robert.k@email.com,1234567802,North
+14,Sophie Turner,Notebook,12.0,8.99,2026-01-28,sophie.t@email.com,1234567803,South
+15,Daniel Clark,Pen Set,6.0,22.5,2026-01-29,daniel.c@email.com,1234567804,East
+16,Error User 1,Printer,-3.0,250.0,2026-01-30,error1@email.com,1234567805,West
+17,Error User 2,Scanner,1.0,180.0,2026-01-31,invalid-email-format,1234567806,North
+18,Error User 3,Tablet,,399.99,2026-02-01,error3@email.com,1234567807,South
+19,Error User 4,Speaker,2.0,125.0,invalid-date,error4@email.com,1234567808,East
+20,Error User 5,Camera,1.0,-500.0,2026-02-03,error5@email.com,1234567809,West
